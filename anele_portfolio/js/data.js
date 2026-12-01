@@ -52,7 +52,7 @@ export const PROJECTS = [
     name: "iKhono Africa",
     index: "04",
     tech: ["PHP", "MySQL", "JavaScript", "HTML/CSS", "REST APIs"],
-    period: "Jan 2026 – Present",
+    period: "Jan 2026 – Nov 2026",
     badge: "LIVE",
     desc: "South African home services platform connecting artisans and clients, formalising the minor building works sector. Full platform: service discovery, booking flow, professional profiles, client and admin dashboards, and secure backend endpoints.",
     link: "https://ikhono.africa",
@@ -61,7 +61,7 @@ export const PROJECTS = [
     name: "TedxDurban",
     index: "05",
     tech: ["HTML", "CSS", "JavaScript", "PHP", "REST APIs", "MySQL"],
-    period: "Apr 2026 – Present",
+    period: "Apr 2026 – Nov 2026",
     badge: "CONTRIBUTION",
     desc: "Live event website for TEDxDurban. My contribution here was improving the overall user experience and making refinements throughout the site experience.",
     link: "https://www.tedxdurban.org/",
@@ -70,7 +70,7 @@ export const PROJECTS = [
     name: "iKhono Mobile",
     index: "06",
     tech: ["React Native", "Expo Go", "GitHub", "Node.js", "Axios", "Zustand", "Supabase"],
-    period: "May 2026 – Present",
+    period: "May 2026 – Nov 2026",
     badge: "MOBILE",
     desc: "Companion South African mobile app for iKhono Africa that connects clients and artisans with service discovery, bookings, messaging, job tracking, ratings, reviews, and secure backend syncing for on the go access.",
     link: null,
@@ -97,9 +97,9 @@ export const PROJECTS = [
 
 export const TIMELINE = [
   {
-    period: "Dec 2025 – Present",
-    role: "Software Engineer Intern (Full Stack)",
-    org: "Zaio Institute of Technology",
+    period: "Dec 2025 – November 2026",
+    role: "Software Engineer Intern",
+    org: "YES4Youth | Zaio Institute of Technology",
     location: "Cape Town, South Africa · Remote",
     type: "work",
     desc: "Employed by Zaio Institute of Technology as a Junior Developer Intern, deployed full stack solutions for the iKhono Africa small business startup. Building client and professional(s) dashboards, booking systems, and backend integrations for a platform formalising South Africa's artisan services sector.",
@@ -121,7 +121,7 @@ export const TIMELINE = [
     desc: "Advanced software engineering, systems design, and development practices. Completed.",
   },
   {
-    period: "Jul 2024 – Jul 2025",
+    period: "Jul 2024 – Jun 2025",
     role: "Web Developer Intern",
     org: "Plum Systems",
     location: "Bellville, Cape Town",
@@ -161,9 +161,9 @@ export const ACHIEVEMENTS = [
 
 export const TERMINAL_LINES = [
   "whoami",
-  "Anele Nqabeni — Software Engineer Intern @ Yes4Youth",
+  "Anele Nqabeni — Software Engineer",
   "ls ~/stack",
-  "PHP  MySQL  Xneelo  KonsoleH HTML CSS  JavaScript  REST APIs ",
+  "PHP  MySQL  React React Native  HTML CSS  JavaScript C# .NET  REST APIs ",
   "cat status.txt",
   "Building real product apps for small businesses and startups",
   "git log --oneline -1",
@@ -185,11 +185,10 @@ export const STATS = [
 
 export const CONFIG_ROWS = [
   ["name", '"Anele Nqabeni"'],
-  ["role", '"Junior Developer Intern"'],
-  ["company", '"Zaio Institute of Technology"'],
+  ["role", '"Software Engineer"'],
   ["location", '"Cape Town, ZA"'],
   ["email", '"anele.nqabeni01@gmail.com"'],
   ["phone", '"+27 67 876 2327"'],
-  ["status", '"open to entry level or junior role opportunities"'],
+  ["status", '"open to graduate entry level or junior role opportunities"'],
   ["education", '"Advanced Dip. ICT — CPUT"'],
 ];

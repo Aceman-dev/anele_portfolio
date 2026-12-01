@@ -217,7 +217,7 @@ export default function Home() {
               Over the past year, I have contributed to production software across startups and enterprise environments, building full stack solutions for <span className={styles.aboutParaWhite}>iKhono Africa</span>, improving the <span className={styles.aboutParaWhite}>TEDxDurban</span> website, contributing to commercial platforms at <span className={styles.aboutParaWhite}>Plum Systems</span>, and developing <span className={styles.aboutParaWhite}>MetroLink</span> as a personal project. Each experience has strengthened my ability to design, build, and deliver software that users depend on.
             </p>
             <p className={styles.aboutPara}>
-              I enjoy working across the full stack, from designing REST APIs and backend services to creating responsive user interfaces and mobile applications with React Native. I'm constantly learning, refining my skills, and challenging myself to become a better <span className={styles.aboutParaAccent}>engineer</span>.
+              I enjoyed working across the full stack, from designing REST APIs and backend services to creating responsive user interfaces and mobile applications with React Native. I'm constantly learning, refining my skills, and challenging myself to become a better <span className={styles.aboutParaAccent}>engineer</span>.
             </p>
             <p className={styles.aboutPara}>
               I'm still early in my career, but I have made every opportunity count. My goal is to build software that matters, collaborate with talented teams, and continue growing into an engineer known for delivering quality work.
